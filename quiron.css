@@ -1,0 +1,22 @@
+/* ===== Sistema de diseño Quirón =====
+   Misma letra que el portal, Qlamps, el curso, el Constructor 3D y el Cotizador.
+   Va después de style.css: solo cambia la letra. No cambia colores (ya eran los de la guía), tamaños ni lugares. */
+
+/* Poppins Regular y Bold (la negrita al 94 %: queda un punto más chica) e IBM Plex Mono para números.
+   Servidas desde la app, funcionan sin conexión. */
+@font-face{font-family:"Poppins";font-style:normal;font-weight:100 500;font-display:swap;src:url(fonts/poppins-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Poppins";font-style:normal;font-weight:550 900;font-display:swap;size-adjust:94%;src:url(fonts/poppins-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"IBM Plex Mono";font-style:normal;font-weight:100 500;font-display:swap;src:url(fonts/ibm-plex-mono-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"IBM Plex Mono";font-style:normal;font-weight:550 900;font-display:swap;src:url(fonts/ibm-plex-mono-latin-600-normal.woff2) format("woff2")}
+
+:root{
+  --lg-font:"Poppins","Segoe UI",system-ui,-apple-system,sans-serif;
+  --lg-mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
+}
+body{letter-spacing:0}
+
+/* Números: medidas que se escriben, valores de los controles y datos de la bandeja */
+.input-with-unit input,.sp-dims,.stat-value,.dim-val,input[type=number]{font-family:var(--lg-mono)}
+
+/* Poppins es más alta: las tarjetas de tamaños vuelven a su alto de antes (entran 4 filas sin cortar la última) */
+.sp-title,.sp-dims{line-height:1.25}
