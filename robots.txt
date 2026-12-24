@@ -1,0 +1,4 @@
+# Páginas públicas de TrayForge 3D
+User-agent: *
+Allow: /
+Sitemap: https://bandejas.quiron3d.com/sitemap.xml
